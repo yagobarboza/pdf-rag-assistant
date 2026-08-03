@@ -1,0 +1,28 @@
+# Ambiente
+.env
+.env.*
+
+# Banco vetorial
+db/
+
+# Base de documentos
+base/
+
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Python
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+
+# IDEs
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
